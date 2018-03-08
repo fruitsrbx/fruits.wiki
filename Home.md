@@ -7,7 +7,7 @@ The Fruits° Wiki is the home to the documentation for the **FruitsNetwork**, th
 
 ## Documentation
 
-**FruitsNetwork Ban Systems:**
+**FruitsNetwork Ban Systems:** `https://github.com/fruitsrbx/fruits/wiki/FruitsNetwork-Ban-Systems`
 
 **FruitsNetwork Data Systems:**
 
