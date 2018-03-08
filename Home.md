@@ -9,7 +9,7 @@ The Fruits° Wiki is the home to the documentation for the **FruitsNetwork**, th
 
 **FruitsNetwork Ban Systems:** `https://github.com/fruitsrbx/fruits/wiki/FruitsNetwork-Ban-Systems`
 
-**FruitsNetwork Data Systems:**
+**FruitsNetwork Data Systems:** `https://github.com/fruitsrbx/fruits/wiki/FruitsNetwork-Data-Systems`
 
 **FruitsNetwork Discord Bot:**
 
