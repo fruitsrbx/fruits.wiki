@@ -5,4 +5,12 @@
 The Fruits° Wiki is the home to the documentation for the **FruitsNetwork**, the **official** **API** and **Data Centre** for Fruits°.
 ***
 
-## Documentation## 
+## Documentation
+
+**FruitsNetwork Ban Systems:**
+
+**FruitsNetwork Data Systems:**
+
+**FruitsNetwork Discord Bot:**
+
+**More additions to the FruitsNetwork to be coming soon.**
